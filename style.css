@@ -2,34 +2,41 @@
   box-sizing: border-box;
 }
 
+/* 淺灰色背景 */
 body {
-  background-color: #eef2f6;
+  background-color: #eceff1;
+  color: #2f363d;
   font-family: "Microsoft JhengHei", sans-serif;
   margin: 0;
   padding: 28px 16px;
 }
 
-/* 每個區塊變成獨立的白色色塊 */
+/* 內容區塊：純白底色搭配淺灰邊框，與背景做出層次 */
 body > * {
   max-width: 640px;
   margin: 0 auto 14px auto;
   background-color: #ffffff;
+  border: 1px solid #d5dce0;
   padding: 18px 22px;
-  border-radius: 10px;
+  border-radius: 8px;
 }
 
-/* 下載連結變成獨立的綠色按鈕色塊 */
+/* 下載連結按鈕 */
 a {
   display: block;
   max-width: 640px;
   margin: 14px auto;
   padding: 14px 20px;
-  background-color: #28a745;
+  background-color: #4a6b68;
   color: #ffffff;
   text-decoration: none;
   text-align: center;
-  border-radius: 10px;
+  border-radius: 8px;
   font-weight: bold;
+}
+
+a:hover {
+  background-color: #3b5754;
 }
 
 .video-back {
