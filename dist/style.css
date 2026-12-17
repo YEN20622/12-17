@@ -1,0 +1,37 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #eef2f6;
+  font-family: "Microsoft JhengHei", sans-serif;
+  margin: 0;
+  padding: 28px 16px;
+}
+
+/* 每個區塊變成獨立的白色色塊 */
+body > * {
+  max-width: 640px;
+  margin: 0 auto 14px auto;
+  background-color: #ffffff;
+  padding: 18px 22px;
+  border-radius: 10px;
+}
+
+/* 下載連結變成獨立的綠色按鈕色塊 */
+a {
+  display: block;
+  max-width: 640px;
+  margin: 14px auto;
+  padding: 14px 20px;
+  background-color: #28a745;
+  color: #ffffff;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.video-back {
+  display: none;
+}
