@@ -13,3 +13,4 @@ window.onload = function () {
 function go(step) {
   i = (i + step + pics.length) % pics.length;
   document.getElementById("p").src = pics[i];
+}
